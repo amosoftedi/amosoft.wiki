@@ -50,7 +50,7 @@ You can absolutely take advantage of prevailing efficiency instead of replicatin
 methods every time.
 
 Moreover, you can profit from two kinds of cost advantages. You can discuss the terms of cost in
-accordance with the sum total of **[Amazon EDI](amosoft.com/amazon-edi-for-vendor-central)** activities your business manages. Moreover, you have the opportunity to solutions whose expenses are passed on throughout a considerable size of market, reducing the standard price. If you start a powerful, adaptable B2B / EDI framework from the inauguration, it provides you a principle for a current profitable computerized marketing and time to come. Operating with a worldwide B2B / EDI services supplier, for instance, OpenText, you obtain the opportunity to a highly flexible system of more
+accordance with the sum total of [Amazon EDI](https://www.amosoft.com/amazon-edi-for-vendor-central) Moreover, you have the opportunity to solutions whose expenses are passed on throughout a considerable size of market, reducing the standard price. If you start a powerful, adaptable B2B / EDI framework from the inauguration, it provides you a principle for a current profitable computerized marketing and time to come. Operating with a worldwide B2B / EDI services supplier, for instance, OpenText, you obtain the opportunity to a highly flexible system of more
 than 600,000 trade partners in each part of the world. You have spoken language methods, specific in-
 country assistance and a variety of value-added solutions to convey the entire logistics network
 perceptibility.
