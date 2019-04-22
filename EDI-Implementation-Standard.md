@@ -21,7 +21,7 @@ Information materials of the EDI 816 Organization Relationships Transaction Set 
 
 •As soon as commencing the testing period, you are believed to be performing with EDI invoicing in two weeks. Suppliers will not be authorized to proceed to the creation of EDI invoices up to the time that all [EDI Integration](https://amosoft.com/edi-integration) and Walmart accounting demands are complied with regarding the authenticity of your invoice information.
 
-**Invoice Testing **
+**Invoice Testing**
 
 •This stage of testing will commence as soon as documents in the Vendor Self-Testing Portal are transferred in Monitor Parallel status. EDI invoices will not be compensated throughout the testing stage.
  
@@ -43,10 +43,10 @@ Information materials of the EDI 816 Organization Relationships Transaction Set 
 
 •In case you obtain a denied or incomplete acknowledgment, you are required to rectify the problem and retransmit the invoices that were denied.
 
-**EDI 864 – Insufficient Data Report (Text Document) **
+**EDI 864 – Insufficient Data Report (Text Document)**
 
 Walmart has defined an incomplete data report through an EDI 864 text document. This document will be sent into your EDI mailbox together with your invoice acknowledgments in the event an invoice is unable to comply with Walmart's data prerequisites. This report will enumerate the invoice number and an explanation of the mistake. It is essential that you rectify the invoices and retransmit, or the invoice will not be settled. See to it that inaccurate invoices alone are resent and not the entire file. As soon as in production, all invoice should be transmitted automatically except previously approved by Walmart Accounting to transmit paper invoices. Take note that Walmart Accounting maintains the privilege to decline or hold up the settlement of an invoice due to difference.
 
-**EDI Production **
+**EDI Production**
 
 As soon as you have efficiently complied with all EDI invoicing prerequisite, which consists of three invoices transmitted without mistake, your business will be transferred into production. All of your [Walmart EDI](https://www.kontorara.com/knowing-the-fundamental-principles-of-walmart-edi/) documents - invoices, purchase orders, 864’s and many others - in the Vendor Self-Testing Portal will as well be transferred to Complete status. All EDI data henceforth must be transmitted through AS2. As soon as in production, you must proceed to keep a strong internet connection and at all times confirm purchase orders not more than twenty-four hours. Bear in mind, all Invoices, all sections, all divisions (for instance Sam’s, Supercenters and Distribution Centers) for your supplier number must be transmitted automatically.
